@@ -69,8 +69,3 @@ mesaj dezvăluit: FLAG{ascuns_in_pixeli}
 Dezvăluirea e inversul ascunderii: adun ultimii biți, îi grupez câte 8 în octeți și mă
 opresc la primul octet nul (terminatorul mesajului).
 
-## Opțional — challenge.bin
-
-Fișierul combină un strat de encoding peste un XOR: linia 1 este
-`base64( xor_0x17( mesaj ) )`, iar linia 2 este un `sha256` de verificare. Pașii:
-base64-decode → XOR cu `0x17` pe fiecare octet → `FLAG{challenge_forensics}`.
